@@ -22,4 +22,8 @@ func routes(_ app: Application) throws {
     app.get("user"){req -> String in
         return "Amay"
     }
+    
+    app.get("hi"){req async throws -> View in
+        return try await req.view.render("hello", ["name": "Leaf"])
+    }
 }

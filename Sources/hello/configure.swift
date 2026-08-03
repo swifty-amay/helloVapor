@@ -1,4 +1,5 @@
 import Vapor
+import Leaf
 
 /// configures your application
 func configure(_ app: Application) async throws {
@@ -6,6 +7,7 @@ func configure(_ app: Application) async throws {
     // app.middleware.use(FileMiddleware(publicDirectory: app.directory.publicDirectory))
     print(app.directory.publicDirectory)
     app.middleware.use(FileMiddleware(publicDirectory: app.directory.publicDirectory))
+    app.views.use(.leaf)
     // register routes
     try routes(app)
 }
