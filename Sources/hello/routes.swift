@@ -24,6 +24,7 @@ func routes(_ app: Application) throws {
     }
     
     app.get("hi"){req async throws -> View in
-        return try await req.view.render("hello", ["name": "Leaf"])
+        let context = HelloContext()
+        return try await req.view.render("child", context)
     }
 }

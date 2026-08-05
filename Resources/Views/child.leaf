@@ -1,0 +1,8 @@
+#extend("main"):
+    #export("body"):
+        <div id="box">
+            <h1 id="heading">Login Form</h1>
+        </div>
+#endexport
+#endextend
+

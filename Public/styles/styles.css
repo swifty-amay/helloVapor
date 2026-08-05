@@ -1,0 +1,23 @@
+body{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-image: url("/images/Gemini_Generated_Image_resmgfresmgfresm.png");
+    background-size: cover;
+    background-repeat: repeat-y;
+
+}
+
+#box{
+    background-color: rgb(220, 158, 76);
+    width: 550px;
+    height: 700px;
+    margin-top: 45px;
+    border-radius: 25px;
+    opacity: 0.4;
+    border: 2px solid #fff;
+}
+
+#heading{
+    color: #000000;
+}

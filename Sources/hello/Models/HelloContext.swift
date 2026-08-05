@@ -7,4 +7,6 @@
 
 import Foundation
 
-Hello #(name)!
+struct HelloContext: Encodable{
+    let planets = ["Mars", "Earth", "Venus"]
+}
